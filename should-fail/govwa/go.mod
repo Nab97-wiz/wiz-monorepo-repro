@@ -1,4 +1,4 @@
-module github.com/Nab97/govwa
+module github.com/Nab97-wiz/govwa
 
 go 1.21
 
