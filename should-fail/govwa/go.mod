@@ -1,3 +1,9 @@
-module github.com/your-username/govwa
+module github.com/Nab97/govwa
 
-go 1.23.0
+go 1.21
+
+require (
+    github.com/beego/beego v1.12.1
+    github.com/gin-gonic/gin v1.3.0
+    golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9
+)
